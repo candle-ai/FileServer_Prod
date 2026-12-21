@@ -5,7 +5,7 @@
             xmlns:mailappor="http://schemas.microsoft.com/office/mailappversionoverrides/1.0" 
             xsi:type="MailApp">
   <Id>32345678-1234-1234-1234-123456789015</Id>
-  <Version>1.3.21.0</Version>
+  <Version>1.3.23.0</Version>
   <ProviderName>Candle AI</ProviderName>
   <DefaultLocale>en-US</DefaultLocale>
   <DisplayName DefaultValue="Candle Legal Workspace"/>
@@ -14,22 +14,10 @@
   <HighResolutionIconUrl DefaultValue="https://candle-ai.github.io/FileServer_Prod/dist-outlook-addin/assets/icon-128.png"/>
   <SupportUrl DefaultValue="https://forms.gle/QFFz1rbFVmwJ96At6"/>
   <AppDomains>
-    <AppDomain>https://us-east-1z03kdzmau.auth.us-east-1.amazoncognito.com</AppDomain>
     <AppDomain>https://cognito-idp.us-east-1.amazonaws.com</AppDomain>
-    <AppDomain>https://api.dev2.trycandle.ai</AppDomain>
-    <AppDomain>https://api.dev.trycandle.ai</AppDomain>
-    <AppDomain>https://api.demo.trycandle.ai</AppDomain>
-    <AppDomain>https://api.staging.trycandle.ai</AppDomain>
     <AppDomain>https://api.trycandle.ai</AppDomain>
-    <AppDomain>https://j9365s3v2k.execute-api.us-east-1.amazonaws.com</AppDomain>
-    <AppDomain>https://candle-663321693918-us-east-1.auth.us-east-1.amazoncognito.com</AppDomain>
-    <AppDomain>https://candle-565393026129-us-east-1.auth.us-east-1.amazoncognito.com</AppDomain>
     <AppDomain>https://candle-448049808205-us-east-1.auth.us-east-1.amazoncognito.com</AppDomain>
     <AppDomain>https://auth.trycandle.ai</AppDomain>
-    <AppDomain>https://auth.staging.trycandle.ai</AppDomain>
-    <AppDomain>https://auth.demo.trycandle.ai</AppDomain>
-    <AppDomain>https://auth.dev.trycandle.ai</AppDomain>
-    <AppDomain>https://auth.dev2.trycandle.ai</AppDomain>
     <AppDomain>https://candle-ai.github.io</AppDomain>
   </AppDomains>
   <Hosts>
